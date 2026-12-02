@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+.taste-skill
+
+# Source footage (the site uses the re-encoded copies in public/video)
+Dentist_examining_patient_in_clinic_*.mp4
